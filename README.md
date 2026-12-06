@@ -1,4 +1,7 @@
 # The World in One Page — Saturday, 5 December 2026
+![make.fun competition badge](https://make.fun/badge/news-image-20261205.svg)
+![make.fun rank badge](https://make.fun/badge/news-image-20261205/sinclairclark/news-image-20261205/rank.svg)
+![make.fun reward badge](https://make.fun/badge/news-image-20261205/sinclairclark/news-image-20261205/reward.svg)
 
 A make.fun bounty entry for **“Sum up 5 December's world news in one image”**
 (<https://make.fun/bounty/news-image-20261205>, $100 prize pool, 50 paid places:
